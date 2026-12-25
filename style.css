@@ -1,0 +1,90 @@
+:root {
+  --primary: var(--primary) #b6895b;
+  --primary: #1f2937;
+  --primary: #fb923c;
+  --primary: #e5e7eb;
+  --primary: #fb923c;
+  --primary: #cd0f0f;
+  background-color: #de1919;
+  "#hamburger-menu"
+
+/*Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:
+      1,
+      4rem 7%;
+
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #ea580c;
+    color: #ffffff;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+}
+.navbar .navbar-logo {
+  font-size: 2rem;
+
+  font-weight: 700;
+
+  color: #fff;
+  font-style: italic;
+}
+
+.navbar .navbar-logo span {
+  color: var(--primary);
+}
+navbar-nav.navbar
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url(){http://unsplash.com}
+  background-size: cover;
+  background-position: center;
+}
+css: {http://unsplash.com}(https:unspash.com);
+<!-- Hero Section End -->
+
+a href="#" class=".navbar-logo">
+<img>src=(img/)"
+alt=logo Titik Nol Coffee" /><span>Titik Nol Coffee</span>
+
+<!-- About Section Start -->
+    section#about.about
+    .navbar. .navbar-logo{
+        display: inline-flex;
+        align-items: center;
+        gap
+    }
+    .hero {
+  min-height: 75vh;
+  display: none;
+  align-items: center;
+  padding: 2rem 5%;
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.82) 38%,
+      rgba(0, 0, 0, 0.35) 100%
+    ),
+    url("img/bg.kopi.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.hero {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.tentang-kami {
+  margin-top: 0;
+}
